@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <script>
+        var name= (prompt("Please Enter Your Name :"));
+    var eng =Number(prompt("ENTER ENGLISH MARKS :") );
+    var urdu= Number(prompt("ENTER URDU MARKS :") ) ;
+    var maths= Number(prompt("ENTER MATHS MARKS :") );
+    var science= Number(prompt("ENTER MATHS MARKS :") );
+    var chemistry= Number(prompt("ENTER MATHS MARKS :") ); 
+    
+        //operations
+        var obtained = eng + urdu + maths +science +chemistry;
+        var percentage =(obtained/ 500)*100;
+        //grade
+        var grade="";
+        if 
+        ("percentage>=90") GRADE="A"; 
+        else if ("percentage>=70") GRADE="B";
+         else if ("percentage>=50") GRADE="C";
+          else if ("percentage>=40") GRADE="D";
+           else " fail";
+          
+           //output
+           document.write ("<h1> STUDENT MARKSHEET </h1>");
+           document.write (" ENTER YOUR NAME PLEASE:"+ name + "<br>");
+           document.write (" ENTER ENGLISH MARKS:" + eng + "<br>");
+           document.write (" ENTER URDU MARKS:" + urdu + "<br>");
+           document.write (" ENTER MATHS MARKS:" + maths + "<br>"); 
+           document.write (" OBTAINED MARKS:" + obtained + "<br>");
+           document.write (" PERCENTAGE:" + percentage + "<br>");
+           document.write (" GRADE:" + GRADE+ "<br>");
+    
+    </script>
+</body>
+</html>
